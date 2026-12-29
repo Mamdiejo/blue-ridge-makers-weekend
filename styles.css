@@ -1,0 +1,580 @@
+/* 1. Color Palette & Variables */
+:root {
+  --bg-page: #f7f4ef;      /* Warm cream background */
+  --bg-card: #ffffff;      /* Clean white cards */
+  --text-main: #2d2926;    /* Soft charcoal (easier on the eyes than pure black) */
+  --text-muted: #665e57;   /* Muted brown-gray for secondary info */
+  --accent-pine: #2f5241;  /* Deep forest green */
+  --accent-clay: #c0603b;  /* Terracotta / pottery clay */
+  --border-soft: #e4ddd3;  /* Subtle warm border */
+}
+
+/* 2. Basic Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Base Body & Typography */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.25rem;
+  color: var(--accent-pine);
+}
+
+/* 4. Hero Header */
+.hero {
+  background-color: var(--accent-pine);
+  color: #f7f4ef;
+  text-align: center;
+  padding: 4.5rem 1.5rem;
+}
+
+.eyebrow {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.85;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+.subtitle {
+  max-width: 550px;
+  margin: 0 auto 2rem;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* 5. Hero Buttons */
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background-color: var(--accent-clay);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  border: 1.5px solid #f7f4ef;
+  color: #f7f4ef;
+}
+
+/* 6. Day Tabs */
+.day-tabs {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 2px solid var(--border-soft);
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px; /* Sits cleanly on top of the section border */
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: var(--accent-pine);
+}
+
+.tab-btn.active {
+  color: var(--accent-pine);
+  border-bottom-color: var(--accent-pine);
+}
+
+/* 7. Category Filter Pills */
+.filter-bar {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.75rem;
+}
+
+.filter-btn {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  color: var(--text-main);
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--accent-clay);
+}
+
+.filter-btn.active {
+  background-color: var(--accent-clay);
+  border-color: var(--accent-clay);
+  color: #ffffff;
+}
+
+/* 8. Schedule Grid & Session Cards */
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.session-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 6px rgba(45, 41, 38, 0.04);
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.time {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent-pine);
+}
+
+.badge.fee {
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: #f9ebe5;
+  color: var(--accent-clay);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+}
+
+.session-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.session-card .details {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+/* 9. Pricing Grid & Cards */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.price-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+.price-card.featured {
+  border: 2px solid var(--accent-pine);
+  box-shadow: 0 6px 16px rgba(47, 82, 65, 0.1);
+}
+
+.price-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--accent-clay);
+  margin-bottom: 1.25rem;
+}
+
+.price-card ul {
+  list-style: none;
+  text-align: left;
+  border-top: 1px solid var(--border-soft);
+  padding-top: 1rem;
+}
+
+.price-card li {
+  padding: 0.4rem 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+/* 10. FAQ Accordion */
+.faq-section details {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.faq-section summary {
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--accent-pine);
+}
+
+.faq-section details p {
+  margin-top: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* 11. Footer */
+footer {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-soft);
+  margin-top: 2rem;
+}
+
+/* 12. Badge Variations */
+.badge.included {
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: #e6efe9;
+  color: var(--accent-pine);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+}
+
+/* 13. Search Bar & Saved Summary */
+.controls-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.search-input {
+  flex: 1 1 260px;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background-color: var(--bg-card);
+  color: var(--text-main);
+}
+
+.search-input:focus {
+  outline: 2px solid var(--accent-pine);
+  outline-offset: 1px;
+}
+
+.saved-summary {
+  background-color: #e6efe9;
+  color: var(--accent-pine);
+  padding: 0.55rem 0.95rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+/* 14. Card Footer & Save Button */
+.card-footer {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-soft);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.save-btn {
+  background-color: var(--bg-card);
+  border: 1px solid var(--accent-pine);
+  color: var(--accent-pine);
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.save-btn:hover {
+  background-color: #e6efe9;
+}
+
+.save-btn.saved {
+  background-color: var(--accent-pine);
+  color: #ffffff;
+}
+
+/* 15. My Schedule View */
+.saved-day-heading {
+  grid-column: 1 / -1;
+  font-size: 1.15rem;
+  color: var(--accent-clay);
+  border-bottom: 1px solid var(--border-soft);
+  padding-bottom: 0.35rem;
+  margin-top: 0.75rem;
+  text-transform: capitalize;
+}
+
+.clear-btn {
+  background: none;
+  border: 1px solid var(--accent-clay);
+  color: var(--accent-clay);
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 0.75rem;
+}
+
+.clear-btn:hover {
+  background-color: #f9ebe5;
+}
+
+/* 16. Day-Planner Calendar View */
+.planner-board {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.planner-column {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  overflow: visible;
+  box-shadow: 0 2px 8px rgba(45, 41, 38, 0.05);
+}
+
+.planner-day-header {
+  background-color: var(--accent-pine);
+  color: #f7f4ef;
+  padding: 0.75rem 1rem;
+  border-radius: 9px 9px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.planner-day-header h3 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.planner-date {
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+.planner-slots {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.planner-slot {
+  position: relative;
+  background-color: var(--bg-page);
+  border-left: 4px solid var(--accent-pine);
+  border-radius: 6px;
+  padding: 0.65rem 0.75rem;
+}
+
+.planner-slot.has-fee {
+  border-left-color: var(--accent-clay);
+}
+
+.planner-slot-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.planner-time {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent-pine);
+}
+
+.planner-remove {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.planner-remove:hover {
+  color: var(--accent-clay);
+}
+
+.planner-slot h4 {
+  font-size: 0.95rem;
+  margin: 0;
+  color: var(--text-main);
+}
+
+/* 17. Hover Detail Popover */
+.planner-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 240px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 10px 24px rgba(45, 41, 38, 0.16);
+  z-index: 20;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+  pointer-events: none;
+}
+
+.planner-slot:hover .planner-popover,
+.planner-slot:focus-within .planner-popover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.popover-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.popover-desc {
+  font-size: 0.82rem;
+  color: var(--text-main);
+  margin: 0.4rem 0 0.55rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 780px) {
+  .planner-board {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 17. Compact Planner Slots & Hover Popover */
+.planner-column {
+  overflow: visible; /* Lets the hover popover float cleanly outside the column */
+}
+
+.planner-day-header {
+  border-radius: 9px 9px 0 0;
+}
+
+.planner-slot {
+  position: relative;
+  cursor: default;
+}
+
+.planner-slot h4 {
+  margin-bottom: 0;
+}
+
+.planner-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 240px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 10px 24px rgba(45, 41, 38, 0.16);
+  z-index: 20;
+
+  /* Hidden by default */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+  pointer-events: none;
+}
+
+/* Reveal on hover or keyboard focus */
+.planner-slot:hover .planner-popover,
+.planner-slot:focus-within .planner-popover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.popover-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.popover-desc {
+  font-size: 0.82rem;
+  color: var(--text-main);
+  margin: 0.4rem 0 0.55rem;
+  line-height: 1.45;
+}

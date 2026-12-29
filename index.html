@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue Ridge Makers' Weekend | Concept Project</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 1. Header & Event Overview -->
+  <header class="hero">
+    <p class="eyebrow">Concept Project &bull; Oct 16–18, 2026 &bull; Asheville, NC</p>
+    <h1>Blue Ridge Makers' Weekend</h1>
+    <p class="subtitle">Three days of hands-on workshops, live demos, and local craft markets.</p>
+    <div class="hero-actions">
+      <a href="#schedule" class="btn btn-primary">View Schedule</a>
+      <a href="#passes" class="btn btn-secondary">Passes &amp; Pricing</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Interactive Schedule Hub -->
+    <section id="schedule" class="container">
+      <h2>Weekend Schedule</h2>
+
+      <!-- Day Tabs -->
+      <div class="day-tabs" role="tablist" aria-label="Event Days">
+        <button class="tab-btn active" data-day="friday">Friday</button>
+        <button class="tab-btn" data-day="saturday">Saturday</button>
+        <button class="tab-btn" data-day="sunday">Sunday</button>
+        <button class="tab-btn" data-day="saved">My Schedule ★</button>
+      </div>
+
+      <!-- Track / Category Filters -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="workshop">Workshops</button>
+        <button class="filter-btn" data-filter="demo">Live Demos</button>
+        <button class="filter-btn" data-filter="market">Market &amp; Q&amp;A</button>
+      </div>
+
+      <!-- Search & My Schedule Summary -->
+    <div class="controls-row">
+    <input
+        type="search"
+        id="search-input"
+        class="search-input"
+        placeholder="Search by keyword..."
+        aria-label="Search schedule"
+    />
+    <div id="saved-summary" class="saved-summary" aria-live="polite">
+        Saved: <strong>0</strong> sessions &bull; Extra fees: <strong>$0</strong>
+    </div>
+    </div>
+
+      <!-- Schedule Cards (1 static card for styling; JS loads the rest later) -->
+      <div id="schedule-grid" class="schedule-grid">
+        <article class="session-card">
+          <div class="card-meta">
+            <span class="time">10:00 AM – 12:00 PM</span>
+            <span class="badge fee">+$25 Materials Fee</span>
+          </div>
+          <h3>Wheel-Thrown Mug Basics</h3>
+          <p class="details"><strong>Room:</strong> Kiln Studio B &bull; <strong>Host:</strong> Maya Lin</p>
+          <p>Learn centering, pulling walls, and shaping handles. All clay and glazing included.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Ticket Tiers & Price Points -->
+    <section id="passes" class="container">
+      <h2>Passes &amp; Pricing</h2>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Single Day Pass</h3>
+          <p class="price">$35</p>
+          <ul>
+            <li>Access to all market booths</li>
+            <li>Live demos &amp; Q&amp;A panels</li>
+            <li>Workshops priced individually</li>
+          </ul>
+        </div>
+
+        <div class="price-card featured">
+          <h3>Full Weekend Pass</h3>
+          <p class="price">$85</p>
+          <ul>
+            <li>All 3 days of market &amp; demo access</li>
+            <li>Early entry on Saturday morning</li>
+            <li>1 free standard workshop slot</li>
+          </ul>
+        </div>
+
+        <div class="price-card">
+          <h3>VIP Workshop Bundle</h3>
+          <p class="price">$140</p>
+          <ul>
+            <li>Everything in Full Weekend</li>
+            <li>3 workshop slots included</li>
+            <li>All materials fees waived</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Logistics & FAQ (no JS needed!) -->
+    <section id="faq" class="container faq-section">
+      <h2>Logistics &amp; FAQ</h2>
+      <details>
+        <summary>What is the refund policy for workshop fees?</summary>
+        <p>Full refunds are available up to 14 days before the event. After that, passes and workshop spots can be transferred to another attendee.</p>
+      </details>
+      <details>
+        <summary>Do I need to bring my own tools or supplies?</summary>
+        <p>No—every hands-on workshop includes tools and materials, covered by the listed fee or your VIP bundle.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Blue Ridge Makers' Weekend — Mock portfolio concept built with HTML, CSS, &amp; Vanilla JS.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

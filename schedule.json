@@ -1,0 +1,92 @@
+[
+  {
+    "day": "friday",
+    "category": "workshop",
+    "time": "10:00 AM – 12:00 PM",
+    "title": "Wheel-Thrown Mug Basics",
+    "room": "Kiln Studio B",
+    "host": "Maya Lin",
+    "fee": "+$25 Materials Fee",
+    "description": "Learn centering, pulling walls, and shaping handles. All clay and glazing included."
+  },
+  {
+    "day": "friday",
+    "category": "demo",
+    "time": "1:00 PM – 2:00 PM",
+    "title": "Hand-Carved Spoon Joinery",
+    "room": "Woodshop Pavilion",
+    "host": "Caleb Brooks",
+    "fee": "Included",
+    "description": "A live walkthrough of grain selection, axe roughing, and safe hook-knife carving."
+  },
+  {
+    "day": "friday",
+    "category": "market",
+    "time": "3:00 PM – 5:30 PM",
+    "title": "Opening Makers' Market & Meet-and-Greet",
+    "room": "Main Hall",
+    "host": "Local Vendors",
+    "fee": "Included",
+    "description": "Browse 30+ regional pottery, fiber, and woodworking booths before the weekend rush."
+  },
+  {
+    "day": "saturday",
+    "category": "workshop",
+    "time": "9:30 AM – 11:30 AM",
+    "title": "Natural Botanical Dyeing",
+    "room": "Textile Loft",
+    "host": "Elena Morales",
+    "fee": "+$20 Materials Fee",
+    "description": "Use walnut hulls, marigold, and indigo to dye two cotton tea towels to take home."
+  },
+  {
+    "day": "saturday",
+    "category": "demo",
+    "time": "1:00 PM – 2:30 PM",
+    "title": "Wire-Wrapping Raw Gemstones",
+    "room": "Craft Tent A",
+    "host": "Samira Patel",
+    "fee": "Included",
+    "description": "Watch techniques for framing raw quartz and agate pendants without soldering."
+  },
+  {
+    "day": "saturday",
+    "category": "market",
+    "time": "3:00 PM – 4:00 PM",
+    "title": "Panel: Pricing Your Handmade Goods",
+    "room": "Main Hall Stage",
+    "host": "Featured Makers",
+    "fee": "Included",
+    "description": "An open Q&A covering material costs, booth fees, and selling at weekend markets."
+  },
+  {
+    "day": "sunday",
+    "category": "workshop",
+    "time": "10:00 AM – 12:00 PM",
+    "title": "Linocut Block Printing",
+    "room": "Print Studio C",
+    "host": "Owen Park",
+    "fee": "+$15 Materials Fee",
+    "description": "Carve a reusable botanical stamp and pull a set of five greeting cards on archival paper."
+  },
+  {
+    "day": "sunday",
+    "category": "demo",
+    "time": "1:00 PM – 2:00 PM",
+    "title": "Sourdough Starter & Scoring Demo",
+    "room": "Heritage Kitchen",
+    "host": "Nora Hayes",
+    "fee": "Included",
+    "description": "Simple tips for maintaining a healthy starter and creating clean decorative scores."
+  },
+  {
+    "day": "sunday",
+    "category": "market",
+    "time": "2:30 PM – 4:30 PM",
+    "title": "Closing Market & Raffle Draw",
+    "room": "Main Hall",
+    "host": "Event Team",
+    "fee": "Included",
+    "description": "Final chance to pick up handmade pieces and enter the weekend vendor gift basket raffle."
+  }
+]
